@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>E-Bebek Kategori</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/search-list.css" />
+  </head>
+  <body>
+    <header id="header">
+      <a href="index.html" class="header-back">
+        <img class="back-icon" src="assets/chevron-left.png" alt="left" />
+        Geri
+      </a>
+      <a href="index.html">
+        <img class="logo" src="assets/images/logo.png" alt="logo" />
+      </a>
+      <button
+        type="button"
+        class="header-search"
+        id="searchBtn"
+        onclick="searchClick()"
+      >
+        <img class="search-icon" src="../assets/search.png" alt="search" />
+        Ara
+      </button>
+
+      <div class="search-container" id="searchContainer">
+        <input
+          type="text"
+          class="search-input use-keyboard-input"
+          placeholder="Lütfen aramak istediğiniz ürünü yazınız"
+        />
+        <button class="close-search" onclick="searchClose()">
+          <img class="close-icon" src="assets/x.png" alt="x" />
+          Aramayı Kapat
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="category-detail">
+        <div class="search-response">
+          Arama Sonucunda <b>25 Adet</b> Ürün Bulundu
+        </div>
+
+        <!--Listing-->
+        <div class="listing">
+          <a href="product-detail.html" class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">
+              HellobabyHellobabyHellobabyHellobabyHellobabyHellobaby
+            </div>
+            <div class="product">
+              Yenidoğan Elbise Kız ElbiseYenidoğan Elbise Kız ElbiseYenidoğan
+              Elbise Kız ElbiseYenidoğan Elbise Kız ElbiseYenidoğan Elbise Kız
+              Elbise
+            </div>
+            <div class="price">149,99 TL</div>
+          </a>
+
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+          <div class="list-item">
+            <img src="assets/images/urun.png" alt="urun" />
+            <div class="brand">Hellobaby</div>
+            <div class="product">Yenidoğan Elbise Kız Elbise</div>
+            <div class="price">149,99 TL</div>
+          </div>
+        </div>
+      </section>
+      <div class="barkod" id="barkod1">
+        <img src="assets/maximize.png" alt="maximize" />
+        Barkod Okutmak İçin TIKLAYINIZ
+      </div>
+
+      <div class="barkod" id="barkod2" style="display: none">
+        <img src="assets/arrowbottom.png" alt="bottom" />
+        Şimdi Okutabilirsiniz
+        <img src="assets/arrowbottom.png" alt="bottom" />
+      </div>
+    </main>
+    <script src="script/index.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const dropdownButtons = document.querySelectorAll(".dropdown-button");
+
+        dropdownButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const dropdown = this.closest(".dropdown"); // En yakın dropdown elementini al
+            const dropdownBackground = dropdown.querySelector(
+              ".dropdown-background"
+            );
+
+            // Eğer aktifse hepsinden 'active' sınıfını kaldır
+            if (dropdown.classList.contains("active")) {
+              dropdown.classList.remove("active");
+              dropdownBackground.classList.remove("active");
+              this.classList.remove("active");
+            } else {
+              // Tüm açık dropdown'ları kapat ve 'active' sınıfını kaldır
+              document.querySelectorAll(".dropdown").forEach((drop) => {
+                drop.classList.remove("active");
+                drop
+                  .querySelector(".dropdown-background")
+                  .classList.remove("active");
+                drop
+                  .querySelector(".dropdown-button")
+                  .classList.remove("active");
+              });
+
+              // Şu anki dropdown'a ve ilgili elemanlara 'active' sınıfını ekle
+              dropdown.classList.add("active");
+              dropdownBackground.classList.add("active");
+              this.classList.add("active");
+            }
+          });
+        });
+
+        // Sayfanın başka bir yerine tıklanırsa tüm dropdownları kapat
+        document.addEventListener("click", function (event) {
+          if (!event.target.closest(".dropdown")) {
+            document.querySelectorAll(".dropdown").forEach((drop) => {
+              drop.classList.remove("active");
+              drop
+                .querySelector(".dropdown-background")
+                .classList.remove("active");
+              drop.querySelector(".dropdown-button").classList.remove("active");
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

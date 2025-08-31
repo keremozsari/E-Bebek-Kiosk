@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>E-Bebek Kategori</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/product-detail.css" />
+  </head>
+  <body>
+    <header id="header">
+      <a href="index.html" class="header-back">
+        <img class="back-icon" src="assets/chevron-left.png" alt="left" />
+        Geri
+      </a>
+      <a href="index.html">
+        <img class="logo" src="assets/images/logo.png" alt="logo" />
+      </a>
+      <button
+        type="button"
+        class="header-search"
+        id="searchBtn"
+        onclick="searchClick()"
+      >
+        <img class="search-icon" src="../assets/search.png" alt="search" />
+        Ara
+      </button>
+
+      <div class="search-container" id="searchContainer">
+        <input
+          type="text"
+          class="search-input use-keyboard-input"
+          placeholder="Lütfen aramak istediğiniz ürünü yazınız"
+        />
+        <button class="close-search" onclick="searchClose()">
+          <img class="close-icon" src="assets/x.png" alt="x" />
+          Aramayı Kapat
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-detail">
+        <div class="slideshow-container">
+          <div class="mySlides">
+            <img src="assets/urun-slide.png" />
+          </div>
+
+          <div class="mySlides">
+            <img src="assets/images/yuncak.png" />
+          </div>
+
+          <div class="mySlides">
+            <img src="assets/urun-slide.png" />
+          </div>
+
+          <a class="prev" onclick="plusSlides(-1)">❮</a>
+          <a class="next" onclick="plusSlides(1)">❯</a>
+        </div>
+        <br />
+
+        <div style="text-align: center">
+          <span class="dot" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+          <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+
+        <div class="product">
+          <div class="product-brand">Hellobaby</div>
+          <div class="products">
+            <div class="product-name">Yenidoğan Elbise Kız Bebek</div>
+            <div class="product-price">149,99 TL</div>
+          </div>
+          <div class="stock">Stok Durumu 5 Adet</div>
+
+          <div class="product-options">
+            <!-- Renk Seçimi -->
+            <div class="color-selection">
+              <h3>Renk</h3>
+              <div class="color-options">
+                <label class="color-option">
+                  <input type="radio" name="color" />
+                  <div class="color-content">
+                    <img src="assets/images/urun.png" alt="Renk 1" />
+                    <span>Fuşya</span>
+                  </div>
+                </label>
+                <label class="color-option">
+                  <input type="radio" name="color" />
+                  <div class="color-content">
+                    <img src="assets/images/urun.png" alt="Renk 2" />
+                    <span>Mavi</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Beden Seçimi -->
+            <div class="size-selection">
+              <div class="size-title">
+                <div class="title">Beden</div>
+                <div class="selected-size">6 Ay</div>
+              </div>
+              <div class="size-options">
+                <label class="size-option">
+                  <input type="radio" name="size" />
+                  <div class="size-content">6 Ay</div>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" />
+                  <div class="size-content">9 Ay</div>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" disabled />
+                  <div class="size-content">1 Yaş</div>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" />
+                  <div class="size-content">1,5 Yaş</div>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" disabled />
+                  <div class="size-content">2 Yaş</div>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" />
+                  <div class="size-content">3 Yaş</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="product-information">
+              <div class="product-information-title">Ürün Özellikleri</div>
+              <div class="product-information-detail">
+                <div>Ürün Grubu: Bebek Elbiseleleri</div>
+                <div>Yaka Tipi : Bisiklet Yaka</div>
+                <div>Kol Tipi : Uzun Kol</div>
+                <div>Sezon: 2022 Kış Kullanım Tipi: Günlük Kullanım</div>
+                <div>Kalıp: Normal Kalıp</div>
+                <div>Kumaş: %100 Pamuk</div>
+                <div>Yumuşak kumaş dokusu ve rahat kalıba sahiptir.</div>
+                <div>30 derecede yıkanabilir.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="barkod" id="barkod1">
+        <img src="assets/maximize.png" alt="maximize" />
+        Barkod Okutmak İçin TIKLAYINIZ
+      </div>
+
+      <div class="barkod" id="barkod2" style="display: none">
+        <img src="assets/arrowbottom.png" alt="bottom" />
+        Şimdi Okutabilirsiniz
+        <img src="assets/arrowbottom.png" alt="bottom" />
+      </div>
+    </main>
+    <script src="script/index.js"></script>
+    <script>
+      let slideIndex = 1;
+      showSlides(slideIndex);
+
+      function plusSlides(n) {
+        showSlides((slideIndex += n));
+      }
+
+      function currentSlide(n) {
+        showSlides((slideIndex = n));
+      }
+
+      function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {
+          slideIndex = 1;
+        }
+        if (n < 1) {
+          slideIndex = slides.length;
+        }
+        for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+          dots[i].className = dots[i].className.replace(" selected", "");
+        }
+        slides[slideIndex - 1].style.display = "flex";
+        dots[slideIndex - 1].className += " selected";
+      }
+    </script>
+  </body>
+</html>
